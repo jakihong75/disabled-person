@@ -1,0 +1,29 @@
+evidence_id,cert_id,entity,event_date,evidence_type,description,amount_krw,amount_scope,source_grade,source_url,verification_limit
+J001,제2017-033호,행복모아,2021-04-15,actual_job,방진복 제조·세탁 및 제빵; 근로자 약 456명 중 장애인 약 400명,,고용 실적 보도,A,https://www.kead.or.kr/bbs/bodo/bbsView.do?bbsCnId=99143&menuId=MENU0893,보도 당시 인원이며 현재 인원 아님
+J002,제2016-022호,링키지랩,2021-04-15,actual_job,웹·앱 접근성 품질검사 및 모니터링,,직무 실적,A,https://www.kead.or.kr/bbs/bodo/bbsView.do?bbsCnId=99143&menuId=MENU0893,개별 근로자 보수나 수령액 미공개
+J003,제2013-063호,하누리,2021-04-15,job_and_training,스팀세차 및 식기세척 관련 직무·훈련 사례,,직무·훈련,A,https://www.kead.or.kr/bbs/bodo/bbsView.do?bbsCnId=99143&menuId=MENU0893,훈련과 취업 실적 구분 필요
+J004,제2019-014호,향기내는사람들,2020-08,actual_job,건설현장 카페에서 바리스타 근무,,직무 실적,A,https://www.kead.or.kr/bbs/bodo/bbsView.do?bbsCnId=99145&menuId=MENU0893,현장별 현재 고용 미확인
+J005,제2015-051호,장미고무공업사,2015-08-20,actual_job,장갑 포장 및 불량 검수; 당시 장애인 19명 고용 보도,,고용 실적,B,https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20150821.22015192512,언론보도 당시 실적
+J006,제2023-074호,에이특공대,2025-08-05,business_model,AI 데이터 라벨링 사업; 이후 사업중단 및 청산 진행,,사업 모델,A,https://kind.krx.co.kr/external/2025/08/05/000473/20250805001106/10601.htm,개별 장애인 수행 업무와 인원은 별도 검증 필요; 2025-05-16 인증취소
+R001,제2026-060호,미즈여성병원,2026-12-03,recruitment,린넨실 및 환경미화 각 1명; 주 16시간; 시급 10320원,,채용공고,A,https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfoworknet&wantedAuthNo=Dd03902612030028,채용 완료 아님; 근무일수 표기 상충; 월 근로시간 지원요건 별도 확인
+R002,제2013-075호,행복누리,공고일 원문 확인,recruitment,사내 매점 직무,,채용공고,A,https://www.kead.or.kr/bbs/jobinfo/bbsView.do?bbsCnId=208014&menuId=MENU2201,채용완료 미확인
+R003,제2013-075호,행복누리,공고일 원문 확인,recruitment,바리스타,,채용공고,A,https://www.kead.or.kr/bbs/jobinfo/bbsView.do?bbsCnId=210445&menuId=MENU2201,채용완료 미확인
+R004,제2026-045호,현대무브,공고일 원문 확인,recruitment,공간 청소·화장실 비품·분리수거,,채용공고,A,https://www.kead.or.kr/bbs/jobinfo/bbsView.do?bbsCnId=215853&menuId=MENU2201,채용완료 미확인
+R005,제2026-045호,현대무브,공고일 원문 확인,training,K-디저트 제작 및 팝업북 관련 훈련,,훈련공고,A,https://www.kead.or.kr/bbs/jobinfo/bbsView.do?bbsCnId=213255&menuId=MENU2201,훈련과 채용 구별
+R006,,기아 이음,공고일 원문 확인,recruitment,바리스타·제빵·시설환경 관련,,채용공고,A,https://www.kead.or.kr/bbs/jobinfo/bbsView.do?bbsCnId=216795&menuId=MENU2201,인증번호 동일성 미확인; 동명이인 법인과 결합 금지
+R007,제2016-022호,링키지랩,공고일 원문 확인,recruitment,바리스타,,채용공고,A,https://www.kead.or.kr/bbs/jobinfo/bbsView.do?bbsCnId=214758&menuId=MENU2201,채용완료 미확인
+H001,제2024-086호,제이원메딕스,공개 당시,headcount,전체 45명 중 중증 16명; 의료용 보호장비 관련 사업,,고용인원,A,https://www.kead.or.kr/bbs/cvcrtrend/bbsPage.do?menuId=MENU0824,사업 제품이 장애인 개인 직무라는 근거는 아님
+G001,제2023-074호,에이특공대,2025-08-05,grant_paid_and_returned,공시상 시설 무상지원금 10억원 수령 후 전액 반환,1000000000,실제 수령 후 전액 반환,A,https://kind.krx.co.kr/external/2025/08/05/000473/20250805001106/10601.htm,현재 순수혜 0; 신규 수령 예측 근거 아님
+G002,제2015-051호,장미고무공업사,2015-08-20,grant_paid_reported,설비 및 편의시설 무상지원금 5억5500만원 지원 보도,555000000,보도상 실제 지원,B,https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20150821.22015192512,정산서 원본 비공개
+G003,,익명 부정수급 사업장,2020,audit_recovery,시설 무상지원금 부정수급 사례,500000000,부정수급 및 환수 대상,A,https://www.korea.kr/briefing/policyBriefingView.do?newsId=156384924,정상 지원 사례 아님
+G004,,익명 사업장,2020,audit_recovery,분사무소 인원 누락 장애인고용장려금 과다 수급 사례,13000000,과다 수급,A,https://eiec.kdi.re.kr/policy/materialView.do?num=199538&top=,정상 지원 사례 아님
+G005,,2020년 선정 사업장 46곳,2020,grant_selection,무상지원 133억원 규모 계획 발표,13300000000,선정·지원예정,A,https://www.kead.or.kr/bbs/bodo/bbsView.do?bbsCnId=98983&menuId=MENU0893,입금액 아님
+G006,,부산 7개 기업,2024,grant_agreement,43.7억원 협약 및 장애인 140명 고용목표,4370000000,협약 예정액,B,https://www.rcsd.or.kr/bbs/sub9/16436,입금·고용실적 미확인
+G007,,2026 일반형 선정 120건,2026,grant_selection,공단 무상지원금 선정심사 결과,42260000000,선정 결정액,A,https://www.kead.or.kr/bbs/standardproduct/bbsView.do?bbsCnId=212823&menuId=MENU0697,개별 기업명과 실입금 미확인
+G008,,2026 자회사 1차 13건,2026,grant_selection,공단 자회사형 무상지원금 1차,3771000000,선정 결정액,A,https://www.kead.or.kr/bbs/standardproduct/bbsView.do?bbsCnId=213273&menuId=MENU0697,개별 실입금 미확인
+G009,,2026 자회사 2차 16건,2026,grant_selection,공단 자회사형 무상지원금 2차,3546000000,선정 결정액,A,https://www.kead.or.kr/bbs/standardproduct/bbsView.do?bbsCnId=214761&menuId=MENU0697,개별 실입금 미확인
+G010,,2026 도약지원 22건,2026,grant_selection,자회사 15건 31억원 및 일반 7건 30억원,6100000000,선정 결정액,A,https://www.kead.or.kr/bbs/standardproduct/bbsView.do?bbsCnId=213648&menuId=MENU0697,중복 선정 가능; 개별 실입금 미확인
+G011,,2026 창업지원 10건,2026,grant_selection,13개 심사 중 10개 선정 및 3개 예비,,선정 건수,A,https://www.kead.or.kr/bbs/standardproduct/bbsView.do?bbsCnId=212709&menuId=MENU0697,지원 결정액 미확인
+T001,,익명 업무승계 납세자,2019-05-09,tax_actual_application,2014년 인증 후 개인사업자 소득세 감면 적용; 2018-10-01 법인 포괄양도 후 잔존감면기간 승계 여부 회신,,사실관계상 적용 경험,A,https://taxlaw.nts.go.kr/pd/USEPDA002P.do?ntstDcmId=010000000000384770,사업장명·결정세액·납부내역 미공개; 법인 감면액 실제 확인 아님
+T002,,익명 사회적기업,2018-01-31,tax_ruling,사회적기업 감면 적용 후 표준사업장 인증; 중복감면 여부 질의,,세무 해석,B,https://autotax.kr/case/%EC%84%9C%EB%A9%B42017%EB%B2%95%EC%9D%B80363%5B%EB%B2%95%EC%9D%B8%EC%84%B8%EA%B3%BC239%5D,표준사업장 실제 세액 미공개
+T003,,기획재정부 예규,2024-01-29,tax_ruling,조세특례제도과-86; 관련 법률 지원금의 조특법 제85조의6 감면대상 소득 여부,,예규,A,https://taxlaw.nts.go.kr/qt/USEQTA002P.do?ntstDcmId=200000000000012471,개별 신고 및 금액 입증 아님; 예규 적용범위 검토
