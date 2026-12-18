@@ -1,0 +1,9 @@
+# 원문 출처 및 무결성
+- 한국장애인고용공단 [2025년 기업체장애인고용실태조사](https://www.kead.or.kr/bbs/presearch/bbsView.do?bbsCnId=209859&menuId=MENU0785), 2025-12-30. [PDF 원본](https://www.kead.or.kr/cmm/fms/downloadDirect.do?key=DC396B7023CF8A337D70), 실제 다운로드 408 PDF쪽, 6,786,858 bytes, SHA-256 20fcdfc394b6def2474a3412bf62771bcd1e019b2d8b423debafb0609783c604. 인쇄 248쪽(PDF 266) 표 3-7-34·35, 249쪽 표 3-7-36, 250쪽 표 3-7-37, 241~242쪽 표 3-7-26·27, 인쇄 338쪽(PDF 356) G16. 게시 페이지 공공누리 제2유형(출처표시+상업적 이용금지)이므로 컨설팅 프로젝트 리포지토리에 완본을 재배포하지 않고 원본 링크와 확인된 사실·수치만 기록.
+- [공공데이터 공단 규모별 고용장려금 지급현황_20251231](https://www.data.go.kr/data/15149520/fileData.do). 직접 받은 원본 grants_2025.csv (UTF-8 BOM, 433 bytes, SHA-256 a6f6537d3c1f1329bc9d7feea47b1b9fe6b17bd5899600e4c55030f8275fe402). 이용허락범위 제한 없음. 원본 8개 행.
+- [공공데이터 공단 장애인고용부담금 신고 사업체 현황_20260131](https://www.data.go.kr/data/3072370/fileData.do). 직접 받은 원본 burdens_20260131.csv (CP949, 12,874 bytes, SHA-256 d518071ac56c4b2271cbb8a11766ac1de0a2b59969c1defa37b7eeb7e0c09d8d). 이용허락범위 제한 없음. 원본 286개 지역·업종 행; 두 금액 공란, 결측 유지.
+- [고용장려금 지원현황 분기 게시판](https://www.kead.or.kr/bbs/publict/bbsPage.do?adt2Code=c9&menuId=MENU0690)
+- [장애인고용장려금 지급기준 고용부 고시 2025-32](https://www.law.go.kr/admRulLsInfoP.do?admRulId=22352&efYd=0)
+- [현행 장애인고용법](https://www.law.go.kr/LSW/lsInfoP.do?ancNo=21138&ancYd=20251111&efYd=20260512&lsiSeq=279737), [시행령 제37조](https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=141780)
+- [행심 2019-22359](https://www.law.go.kr/DRF/lawService.do?ID=266039&OC=unicpla&mobileYn=Y&target=decc&type=HTML), [행심 2022-03909](https://www.law.go.kr/DRF/lawService.do?ID=245347&OC=unicpla&mobileYn=Y&target=decc&type=HTML), [행심 2011-25967](https://www.law.go.kr/DRF/lawService.do?ID=198651&OC=unicpla&mobileYn=Y&target=decc&type=HTML) 원문 링크 및 보고서 사건별 요약. 권익위 공개본과 교차 대조.
+- [서울교육청 환급 발표 보도1](https://www.fnnews.com/news/202610201036559267), [보도2](https://www.newspim.com/news/view/20261020000101) 기사 원문은 링크로만 제공.
